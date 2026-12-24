@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "export-check"
+version = "0.1.0"
+description = "Check a finished video for stray frames, freezes, black gaps, flashes and audio dead air before you post it."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "export-check contributors" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21"]
+
+[project.scripts]
+export-check = "export_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
